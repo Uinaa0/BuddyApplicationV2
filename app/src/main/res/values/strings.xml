@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Buddy Application</string>
+    <string name="add_new_friend">Add New Friend</string>
+    <string name="name">Name</string>
+    <string name="enter_friend_s_name">Enter friend\'s name</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="phone_hint">e.g., 0123456789</string>
+    <string name="email_address">Email Address</string>
+    <string name="email_hint">e.g., friend@example.com</string>
+    <string name="address_information">Address Information</string>
+    <string name="address_1">Address 1 (House/Lot/Floor &amp; Building)</string>
+    <string name="address_1_hint">e.g., No. 66 Jalan Kenari</string>
+    <string name="address_2">Address 2 (Street/District)</string>
+    <string name="address_2_hint">e.g., Taman Kenari</string>
+    <string name="address_3">Address 3 (Postcode &amp; Locality)</string>
+    <string name="address_3_hint">e.g., 43000 KAJANG</string>
+    <string name="address_4">Address 4 (State)</string>
+    <string name="address_4_hint">e.g., SELANGOR</string>
+    <string name="save_friend">Save Friend</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Login and Signup Strings -->
+    <string name="login_title">Login</string>
+    <string name="signup_title">Sign Up</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_signup">Sign Up</string>
+    <string name="txt_not_a_member">Not a member? Sign up now</string>
+    <string name="txt_already_a_member">Already a member? Login</string>
+    <string name="login_success">Login Successful!</string>
+    <string name="signup_success">Signup Successful!</string>
+    <string name="error_fill_all_fields">Please fill all fields</string>
+    <string name="error_passwords_not_match">Passwords do not match</string>
+    <string name="error_invalid_credentials">Invalid username or password</string>
+    <string name="nav_header_subtitle">Your Personal Friend Manager</string>
+</resources>
